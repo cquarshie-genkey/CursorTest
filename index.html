@@ -18,15 +18,41 @@
     main {
       text-align: center;
       padding: 2rem;
+      max-width: 32rem;
     }
     h1 {
       font-size: 2.5rem;
       font-weight: 700;
       margin-bottom: 0.5rem;
     }
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
     p {
       color: #94a3b8;
       font-size: 1.125rem;
+    }
+    .contacts {
+      margin-top: 2.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid #334155;
+      text-align: left;
+    }
+    .contacts ul {
+      list-style: none;
+    }
+    .contacts li {
+      margin-bottom: 0.75rem;
+      color: #94a3b8;
+    }
+    .contacts a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+    .contacts a:hover {
+      text-decoration: underline;
     }
   </style>
 </head>
@@ -34,6 +60,14 @@
   <main>
     <h1>CursorTest</h1>
     <p>Welcome to the CursorTest project.</p>
+
+    <section class="contacts">
+      <h2>Contact</h2>
+      <ul>
+        <li>Email: <a href="mailto:contact@example.com">contact@example.com</a></li>
+        <li>GitHub: <a href="https://github.com/cquarshie-genkey/CursorTest">cquarshie-genkey/CursorTest</a></li>
+      </ul>
+    </section>
   </main>
 </body>
 </html>
